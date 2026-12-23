@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northwind Motors: Employee Offer</title>
+  <!-- Fictional training template. Northwind Motors is not a real company. -->
+  <style>
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #222;
+    }
+    .container {
+      max-width: 640px;
+      margin: 24px auto;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .header {
+      background: #15263d;
+      color: #ffffff;
+      text-align: center;
+      padding: 24px 16px;
+    }
+    .header .wordmark {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .header h1 {
+      font-size: 20px;
+      margin: 12px 0 0;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    .content {
+      padding: 28px 32px;
+      line-height: 1.55;
+    }
+    .urgency {
+      background: #fff3f5;
+      color: #b3142c;
+      border: 2px solid #b3142c;
+      border-radius: 24px;
+      display: inline-block;
+      padding: 8px 16px;
+      font-weight: 700;
+      margin: 8px 0 16px;
+    }
+    .offer {
+      font-size: 24px;
+      font-weight: 700;
+      color: #15263d;
+      margin: 16px 0;
+    }
+    .cta-wrap {
+      text-align: center;
+      margin: 28px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      background: #b3142c;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 24px;
+      font-weight: 700;
+    }
+    .testimonial {
+      background: #f6f7f9;
+      border-left: 4px solid #b3142c;
+      border-radius: 4px;
+      padding: 16px;
+      margin: 24px 0;
+    }
+    .footer {
+      background: #15263d;
+      color: #d7dce4;
+      text-align: center;
+      font-size: 12px;
+      padding: 18px 16px;
+      line-height: 1.6;
+    }
+    .footer a {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="wordmark">NORTHWIND MOTORS</div>
+      <h1>EMPLOYEE EXCLUSIVE OFFER</h1>
+    </div>
+
+    <div class="content">
+      <p>Dear {{.FirstName}},</p>
+
+      <div class="urgency">LIMITED TIME OFFER - EXPIRES IN 48 HOURS</div>
+
+      <p class="offer">40% OFF SELECTED NORTHWIND MODELS</p>
+
+      <p>As part of our <strong>Employee Recognition Initiative</strong>, you are invited to review the following benefits:</p>
+
+      <ul>
+        <li><strong>Priority vehicle allocation</strong></li>
+        <li><strong>Extended warranty coverage</strong></li>
+        <li><strong>Charging credit bundle</strong></li>
+      </ul>
+
+      <div class="cta-wrap">
+        <!-- GoPhish replaces {{.URL}} with the tracked landing page link during an authorized simulation. -->
+        <a href="{{.URL}}" class="cta-button">REVIEW YOUR OFFER</a>
+      </div>
+
+      <div class="testimonial">
+        <em>"The employee discount made upgrading to a new commuter car affordable."</em><br>
+        <strong>- Sample Employee, Northwind Motors (fictional quote)</strong>
+      </div>
+
+      <p><strong>Next steps described in the email:</strong></p>
+      <ol>
+        <li>Verify your employment status</li>
+        <li>Review the program guidelines</li>
+        <li>Complete the enrollment form</li>
+      </ol>
+      <p>This message is part of a phishing awareness exercise. Northwind Motors is a fictional company.</p>
+    </div>
+
+    <div class="footer">
+      <p>Northwind Motors Employee Benefits Program (training sample)</p>
+      <p>This email was written for an authorized security awareness lab. It does not represent a real offer.</p>
+      <p><a href="#">Privacy Policy</a> | <a href="#">Unsubscribe</a></p>
+    </div>
+  </div>
+</body>
+</html>

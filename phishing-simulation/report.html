@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Awareness Template Exercise Report</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f2f4f7;
+      color: #1f2933;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 820px;
+      margin: 32px auto;
+      background: #ffffff;
+      padding: 40px 48px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(21, 38, 61, 0.1);
+    }
+    h1, h2 {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #15263d;
+      line-height: 1.25;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 30px;
+    }
+    h2 {
+      margin-top: 32px;
+      font-size: 20px;
+    }
+    .meta {
+      color: #616e7c;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    .notice {
+      background: #fff7e6;
+      border: 1px solid #f0c36d;
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #d9e2ec;
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f4f8;
+    }
+    code {
+      background: #f0f4f8;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Phishing Awareness Template Exercise</h1>
+    <p class="meta">Author: Ali Bouanane | Format: sanitized training write-up</p>
+
+    <p class="notice">
+      This report describes a classroom phishing awareness exercise. The company, offer, quote and employee in the templates are fictional, and the landing page collects no data. The original version of this repository used a real car brand and an employee verification form; both were replaced so the repository can be shared safely.
+    </p>
+
+    <h2>Purpose</h2>
+    <p>
+      The exercise shows how a phishing email and landing page are put together, so defenders can recognize the patterns and explain them to users. The materials are an email template, a landing page and this write-up.
+    </p>
+
+    <h2>What the templates contain</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>File</th>
+          <th>Content</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>email-template.html</code></td>
+          <td>An HTML email for a fictional company, Northwind Motors. It offers a large employee discount on a vehicle and creates a 48-hour deadline. GoPhish-style placeholders <code>{{.FirstName}}</code> and <code>{{.URL}}</code> show where a test platform would insert recipient and link values.</td>
+        </tr>
+        <tr>
+          <td><code>landing-page.html</code></td>
+          <td>A static page styled with the fictional brand colors. It has no form fields, no scripts and no network requests. It explains the red flags the email uses.</td>
+        </tr>
+        <tr>
+          <td><code>report.html</code></td>
+          <td>This write-up.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Why the email works</h2>
+    <ol>
+      <li><strong>Authority.</strong> The message appears to come from an internal employee benefits program.</li>
+      <li><strong>Scarcity and urgency.</strong> The offer expires in 48 hours, which pushes the reader to act before checking.</li>
+      <li><strong>Personalization.</strong> The greeting uses a first-name placeholder, which a real campaign tool would fill in.</li>
+      <li><strong>Social proof.</strong> A testimonial from a supposed employee makes the offer feel normal.</li>
+      <li><strong>Visual mimicry.</strong> Familiar colors, typography and a benefits portal layout lower suspicion.</li>
+    </ol>
+
+    <h2>Red flags for training</h2>
+    <ul>
+      <li>An unexpected offer that asks the reader to verify employment or enter personal data.</li>
+      <li>A link in the email whose real destination differs from the displayed company domain.</li>
+      <li>A deadline measured in hours for a benefit that would normally be announced through official channels.</li>
+      <li>A request to open an attachment or sign in from an unsolicited message.</li>
+      <li>A sender address that does not match the company domain.</li>
+    </ul>
+
+    <h2>Running this as an authorized exercise</h2>
+    <p>
+      Awareness simulations should be approved by the organization, run only against its own consenting staff, and hosted on infrastructure the organization controls. A common setup is GoPhish with a dedicated sending domain, a landing page that only records whether a test link was opened, and a debrief that explains the red flags to participants. Avoid collecting passwords in simulations. Do not reuse a real brand or real employee data without permission.
+    </p>
+
+    <h2>What changed from the classroom draft</h2>
+    <ul>
+      <li>Replaced a real automaker brand, logo URL and vehicle photo with a fictional company and plain text styling.</li>
+      <li>Removed the employee verification form and its input fields so the landing page cannot collect data.</li>
+      <li>Removed claims about live reconnaissance, SMTP setup and campaign delivery that were not backed by files in the repository.</li>
+      <li>Replaced a weaponized payload and credential harvesting description in the draft with this sanitized write-up.</li>
+    </ul>
+  </main>
+</body>
+</html>
