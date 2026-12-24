@@ -28,7 +28,3 @@ These files are for security awareness training and approved simulations. Use th
 ## Sanitization
 
 An earlier version of this repository used a real car brand and a form that asked for an employee ID and corporate email. I replaced the brand with the fictional Northwind Motors, removed the form and rewrote the report so it describes only the templates that exist in the repository. Claims about target lists, SMTP setup, live campaign delivery and payloads were removed.
-
-## License
-
-MIT. See `LICENSE`.
